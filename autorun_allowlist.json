@@ -1,0 +1,50 @@
+
+{
+    "approved_entries": [
+        {
+            "location": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "entry": "OneDrive",
+            "value": "\"C:\\Program Files\\Microsoft OneDrive\\OneDrive.exe\" /background"
+        },
+        {
+            "location": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "entry": "Opera Stable",
+            "value": "\"C:\\Users\\BALAJI\\AppData\\Local\\Programs\\Opera\\opera.exe\" --autostart"
+        },
+        {
+            "location": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "entry": "CanvaAutoLaunchAvailabilityCheckAgent",
+            "value": "\"C:\\Users\\BALAJI\\AppData\\Local\\Programs\\Canva\\Canva.exe\" --start-availability-check-agent"
+        },
+        {
+            "location": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "entry": "MicrosoftEdgeAutoLaunch_D7C8C20D048BD70F4EF18DC61F3A3DFB",
+            "value": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --win-session-start"
+        },
+        {
+            "location": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "entry": "Ditto",
+            "value": "C:\\Program Files\\Ditto\\Ditto.exe"
+        },
+        {
+            "location": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "entry": "SecurityHealth",
+            "value": "%windir%\\system32\\SecurityHealthSystray.exe"
+        },
+        {
+            "location": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "entry": "RtkAudUService",
+            "value": "\"C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\realtekservice.inf_amd64_807802da47ae00a3\\RtkAudUService64.exe\" -background"
+        },
+        {
+            "location": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "entry": "AvastUI.exe",
+            "value": "\"C:\\Program Files\\Avast Software\\Avast\\AvLaunch.exe\" /gui"
+        },
+        {
+            "location": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "entry": "Opera Browser Assistant",
+            "value": "\"C:\\Users\\BALAJI\\AppData\\Local\\Programs\\Opera\\assistant\\browser_assistant.exe\" --autostart"
+        }
+    ]
+}
