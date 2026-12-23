@@ -1,0 +1,162 @@
+{
+    "report_generated_at": "2026-12-18T12:45:09",
+    "project": "Windows Registry Change Monitoring System",
+    "baseline": {
+        "created_at": "2026-12-09T11:38:05",
+        "registry_summary": [
+            {
+                "location": "HKCU",
+                "registry_path": "Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+                "status": "Available",
+                "entry_count": 7
+            },
+            {
+                "location": "HKCU",
+                "registry_path": "Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+                "status": "Available",
+                "entry_count": 0
+            },
+            {
+                "location": "HKLM",
+                "registry_path": "Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+                "status": "Available",
+                "entry_count": 3
+            },
+            {
+                "location": "HKLM",
+                "registry_path": "Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+                "status": "Available",
+                "entry_count": 0
+            },
+            {
+                "location": "HKCU",
+                "registry_path": "Software\\RegistryMonitorDemo",
+                "status": "Available",
+                "entry_count": 0
+            }
+        ],
+        "total_autorun_entries": 10
+    },
+    "change_detection": {
+        "scan_time": "2026-12-18 12:40:03",
+        "status": "No changes",
+        "total_changes": 0,
+        "changes": []
+    },
+    "continuous_monitoring": {
+        "total_events": 6,
+        "events": [
+            {
+                "timestamp": "2026-12-08 11:57:41",
+                "change": "ADDED",
+                "entry": "HKCU\\Software\\RegistryMonitorDemo\\ContinuousTest",
+                "new_value": "Continuous Monitoring Test"
+            },
+            {
+                "timestamp": "2026-12-08 12:05:33",
+                "change": "MODIFIED",
+                "entry": "HKCU\\Software\\RegistryMonitorDemo\\ContinuousTest",
+                "old_value": "Modified Monitoring Test",
+                "new_value": "Modified Test Version 2"
+            },
+            {
+                "timestamp": "2026-12-08 12:10:29",
+                "change": "DELETED",
+                "entry": "HKCU\\Software\\RegistryMonitorDemo\\ContinuousTest",
+                "old_value": "Continuous Monitoring Test"
+            },
+            {
+                "timestamp": "2026-12-17 10:54:33",
+                "change": "ADD",
+                "entry": "HKCU\\Software\\RegistryMonitorDemo\\TestEntry",
+                "new_value": "TestValue"
+            },
+            {
+                "timestamp": "2026-12-17 11:11:59",
+                "change": "MODIFY",
+                "entry": "HKCU\\Software\\RegistryMonitorDemo\\TestEntry",
+                "old_value": "TestValue",
+                "new_value": "ModifiedValue"
+            },
+            {
+                "timestamp": "2026-12-17 11:17:01",
+                "change": "DELETE",
+                "entry": "HKCU\\Software\\RegistryMonitorDemo\\TestEntry",
+                "old_value": "ModifiedValue"
+            }
+        ],
+        "monitoring_interval_seconds": 30,
+        "note": "Monitoring runs only while the monitoring script is active."
+    },
+    "security_alerts": {
+        "scan_time": "2026-12-18 12:42:22",
+        "total_alerts": 0,
+        "alerts": [],
+        "note": "Alerts indicate suspicious registry configurations and require manual investigation. They are not proof of malware."
+    },
+    "security_log": {
+        "total_log_entries": 50,
+        "entries": [
+            "2026-12-08 11:00:15 | INFO | Registry monitoring session started.",
+            "2026-12-08 11:00:15 | INFO | Windows Registry scan initialized.",
+            "2026-12-08 11:00:15 | INFO | Security analysis completed.",
+            "2026-12-08 11:00:15 | INFO | No configured risk indicators were reported by this test run.",
+            "2026-12-08 11:14:23 | INFO | Registry monitoring session started.",
+            "2026-12-08 11:14:23 | INFO | Scan time: 2026-12-08 11:09:44",
+            "2026-12-08 11:14:23 | INFO | Total alerts: 0",
+            "2026-12-08 11:14:23 | INFO | No configured alert indicators detected.",
+            "2026-12-08 11:14:23 | INFO | Registry monitoring session completed.",
+            "2026-12-08 19:19:19 | INFO | Registry monitoring session started.",
+            "2026-12-08 19:19:19 | INFO | Scan time: 2026-12-08 19:18:47",
+            "2026-12-08 19:19:19 | INFO | Total alerts: 0",
+            "2026-12-08 19:19:19 | INFO | No configured alert indicators detected.",
+            "2026-12-08 19:19:19 | INFO | Registry monitoring session completed.",
+            "2026-12-09 11:40:01 | INFO | Registry monitoring session started.",
+            "2026-12-09 11:40:01 | INFO | Scan time: 2026-12-09 11:39:34",
+            "2026-12-09 11:40:01 | INFO | Total alerts: 0",
+            "2026-12-09 11:40:01 | INFO | No configured alert indicators detected.",
+            "2026-12-09 11:40:01 | INFO | Registry monitoring session completed.",
+            "{\"time\": \"2026-12-09 18:00:26\", \"action\": \"ADD\", \"location\": \"HKCU\\\\Software\\\\RegistryMonitorDemo\", \"entry\": \"TestEntry\", \"new_value\": \"AddedSuccessfully\"}",
+            "{\"time\": \"2026-12-09 18:04:29\", \"action\": \"MODIFY\", \"location\": \"HKCU\\\\Software\\\\RegistryMonitorDemo\", \"entry\": \"TestEntry\", \"old_value\": \"AddedSuccessfully\", \"new_value\": \"ModifiedSuccessfully\"}",
+            "{\"time\": \"2026-12-09 18:07:02\", \"action\": \"DELETE\", \"location\": \"HKCU\\\\Software\\\\RegistryMonitorDemo\", \"entry\": \"TestEntry\", \"old_value\": \"ModifiedSuccessfully\"}",
+            "2026-12-09 18:19:18 | INFO | Registry monitoring session started.",
+            "2026-12-09 18:19:18 | INFO | Scan time: 2026-12-09 18:18:39",
+            "2026-12-09 18:19:18 | INFO | Total alerts: 0",
+            "2026-12-09 18:19:18 | INFO | No configured alert indicators detected.",
+            "2026-12-09 18:19:18 | INFO | Registry monitoring session completed.",
+            "2026-12-09 18:52:53 | INFO | Registry monitoring session started.",
+            "2026-12-09 18:52:53 | INFO | Scan time: 2026-12-09 18:51:30",
+            "2026-12-09 18:52:53 | INFO | Total alerts: 0",
+            "2026-12-09 18:52:53 | INFO | No configured alert indicators detected.",
+            "2026-12-09 18:52:53 | INFO | Registry monitoring session completed.",
+            "2026-12-10 10:36:10 | INFO | Registry monitoring session started.",
+            "2026-12-10 10:36:10 | INFO | Scan time: 2026-12-10 10:35:34",
+            "2026-12-10 10:36:10 | INFO | Total alerts: 0",
+            "2026-12-10 10:36:10 | INFO | No configured alert indicators detected.",
+            "2026-12-10 10:36:10 | INFO | Registry monitoring session completed.",
+            "{\"time\": \"2026-12-17 10:20:45\", \"action\": \"ADD\", \"location\": \"HKCU\\\\Software\\\\RegistryMonitorDemo\", \"entry\": \"TestEntry\", \"new_value\": \"TestValue\"}",
+            "{\"time\": \"2026-12-17 10:22:47\", \"action\": \"MODIFY\", \"location\": \"HKCU\\\\Software\\\\RegistryMonitorDemo\", \"entry\": \"TestEntry\", \"old_value\": \"TestValue\", \"new_value\": \"ModifiedValue\"}",
+            "{\"time\": \"2026-12-17 10:24:10\", \"action\": \"DELETE\", \"location\": \"HKCU\\\\Software\\\\RegistryMonitorDemo\", \"entry\": \"TestEntry\", \"old_value\": \"ModifiedValue\"}",
+            "2026-12-17 12:25:06 | INFO | Registry monitoring session started.",
+            "2026-12-17 12:25:06 | INFO | Scan time: 2026-12-17 12:04:03",
+            "2026-12-17 12:25:06 | INFO | Total alerts: 0",
+            "2026-12-17 12:25:06 | INFO | No configured alert indicators detected.",
+            "2026-12-17 12:25:06 | INFO | Registry monitoring session completed.",
+            "2026-12-18 12:43:49 | INFO | Registry monitoring session started.",
+            "2026-12-18 12:43:49 | INFO | Scan time: 2026-12-18 12:42:22",
+            "2026-12-18 12:43:49 | INFO | Total alerts: 0",
+            "2026-12-18 12:43:49 | INFO | No configured alert indicators detected.",
+            "2026-12-18 12:43:49 | INFO | Registry monitoring session completed."
+        ]
+    },
+    "baseline_integrity": {
+        "sha256_reference": "3909c62a9cffae970b6975a7388e9de0cde731bca208476616e1ad3c43a8a17d",
+        "note": "This is the stored reference hash. Run the integrity checker separately to verify the current baseline."
+    },
+    "project_scope_and_limitations": [
+        "Monitoring covers only the configured registry paths.",
+        "Risk checks use selected indicators and are not comprehensive malware detection.",
+        "No configured alerts does not prove that the system is malware-free.",
+        "Continuous monitoring operates only while the script is running."
+    ]
+}

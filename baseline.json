@@ -1,0 +1,78 @@
+{
+    "created_at": "2026-12-09T11:38:05",
+    "project": "Windows Registry Change Monitoring System",
+    "registry_data": [
+        {
+            "location": "HKCU",
+            "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "status": "Available",
+            "entries": [
+                {
+                    "name": "OneDrive",
+                    "value": "\"C:\\Program Files\\Microsoft OneDrive\\OneDrive.exe\" /background"
+                },
+                {
+                    "name": "Opera Stable",
+                    "value": "\"C:\\Users\\BALAJI\\AppData\\Local\\Programs\\Opera\\opera.exe\" --autostart"
+                },
+                {
+                    "name": "KVMS Pro Lite",
+                    "value": "\"C:\\Program Files\\CP Plus\\KVMSProLite\\KVMS Pro Lite.exe\""
+                },
+                {
+                    "name": "CanvaAutoLaunchAvailabilityCheckAgent",
+                    "value": "\"C:\\Users\\BALAJI\\AppData\\Local\\Programs\\Canva\\Canva.exe\" --start-availability-check-agent"
+                },
+                {
+                    "name": "MicrosoftEdgeAutoLaunch_D7C8C20D048BD70F4EF18DC61F3A3DFB",
+                    "value": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --win-session-start"
+                },
+                {
+                    "name": "Ditto",
+                    "value": "C:\\Program Files\\Ditto\\Ditto.exe"
+                },
+                {
+                    "name": "Opera Browser Assistant",
+                    "value": "\"C:\\Users\\BALAJI\\AppData\\Local\\Programs\\Opera\\assistant\\browser_assistant.exe\" --autostart"
+                }
+            ]
+        },
+        {
+            "location": "HKCU",
+            "path": "Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+            "status": "Available",
+            "entries": []
+        },
+        {
+            "location": "HKLM",
+            "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "status": "Available",
+            "entries": [
+                {
+                    "name": "SecurityHealth",
+                    "value": "%windir%\\system32\\SecurityHealthSystray.exe"
+                },
+                {
+                    "name": "RtkAudUService",
+                    "value": "\"C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\realtekservice.inf_amd64_807802da47ae00a3\\RtkAudUService64.exe\" -background"
+                },
+                {
+                    "name": "AvastUI.exe",
+                    "value": "\"C:\\Program Files\\Avast Software\\Avast\\AvLaunch.exe\" /gui"
+                }
+            ]
+        },
+        {
+            "location": "HKLM",
+            "path": "Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+            "status": "Available",
+            "entries": []
+        },
+        {
+            "location": "HKCU",
+            "path": "Software\\RegistryMonitorDemo",
+            "status": "Available",
+            "entries": []
+        }
+    ]
+}

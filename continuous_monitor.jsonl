@@ -1,0 +1,6 @@
+{"timestamp": "2026-12-08 11:57:41", "change": "ADDED", "entry": "HKCU\\Software\\RegistryMonitorDemo\\ContinuousTest", "new_value": "Continuous Monitoring Test"}
+{"timestamp": "2026-12-08 12:05:33", "change": "MODIFIED", "entry": "HKCU\\Software\\RegistryMonitorDemo\\ContinuousTest", "old_value": "Modified Monitoring Test", "new_value": "Modified Test Version 2"}
+{"timestamp": "2026-12-08 12:10:29", "change": "DELETED", "entry": "HKCU\\Software\\RegistryMonitorDemo\\ContinuousTest", "old_value": "Continuous Monitoring Test"}
+{"timestamp": "2026-12-17 10:54:33", "change": "ADD", "entry": "HKCU\\Software\\RegistryMonitorDemo\\TestEntry", "new_value": "TestValue"}
+{"timestamp": "2026-12-17 11:11:59", "change": "MODIFY", "entry": "HKCU\\Software\\RegistryMonitorDemo\\TestEntry", "old_value": "TestValue", "new_value": "ModifiedValue"}
+{"timestamp": "2026-12-17 11:17:01", "change": "DELETE", "entry": "HKCU\\Software\\RegistryMonitorDemo\\TestEntry", "old_value": "ModifiedValue"}

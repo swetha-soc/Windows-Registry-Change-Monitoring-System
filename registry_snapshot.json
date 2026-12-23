@@ -1,0 +1,49 @@
+{
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run": {
+        "OneDrive": {
+            "value": "\"C:\\Program Files\\Microsoft OneDrive\\OneDrive.exe\" /background",
+            "type": 1
+        },
+        "Opera Stable": {
+            "value": "\"C:\\Users\\BALAJI\\AppData\\Local\\Programs\\Opera\\opera.exe\" --autostart",
+            "type": 1
+        },
+        "KVMS Pro Lite": {
+            "value": "\"C:\\Program Files\\CP Plus\\KVMSProLite\\KVMS Pro Lite.exe\"",
+            "type": 1
+        },
+        "CanvaAutoLaunchAvailabilityCheckAgent": {
+            "value": "\"C:\\Users\\BALAJI\\AppData\\Local\\Programs\\Canva\\Canva.exe\" --start-availability-check-agent",
+            "type": 1
+        },
+        "MicrosoftEdgeAutoLaunch_D7C8C20D048BD70F4EF18DC61F3A3DFB": {
+            "value": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --win-session-start",
+            "type": 1
+        },
+        "Ditto": {
+            "value": "C:\\Program Files\\Ditto\\Ditto.exe",
+            "type": 1
+        },
+        "Opera Browser Assistant": {
+            "value": "\"C:\\Users\\BALAJI\\AppData\\Local\\Programs\\Opera\\assistant\\browser_assistant.exe\" --autostart",
+            "type": 1
+        }
+    },
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce": {},
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Run": {
+        "SecurityHealth": {
+            "value": "%windir%\\system32\\SecurityHealthSystray.exe",
+            "type": 2
+        },
+        "RtkAudUService": {
+            "value": "\"C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\realtekservice.inf_amd64_807802da47ae00a3\\RtkAudUService64.exe\" -background",
+            "type": 1
+        },
+        "AvastUI.exe": {
+            "value": "\"C:\\Program Files\\Avast Software\\Avast\\AvLaunch.exe\" /gui",
+            "type": 1
+        }
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce": {},
+    "HKCU\\Software\\RegistryMonitorDemo": {}
+}

@@ -1,0 +1,78 @@
+{
+    "scan_time": "2026-12-22 10:26:52",
+    "status": "No changes",
+    "total_changes": 0,
+    "changes": [],
+    "autorun_analysis": [
+        {
+            "location": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "entry": "OneDrive",
+            "command": "\"C:\\Program Files\\Microsoft OneDrive\\OneDrive.exe\" /background",
+            "executable_path": "C:\\Program Files\\Microsoft OneDrive\\OneDrive.exe",
+            "status": "APPROVED"
+        },
+        {
+            "location": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "entry": "Opera Stable",
+            "command": "\"C:\\Users\\BALAJI\\AppData\\Local\\Programs\\Opera\\opera.exe\" --autostart",
+            "executable_path": "C:\\Users\\BALAJI\\AppData\\Local\\Programs\\Opera\\opera.exe",
+            "status": "APPROVED"
+        },
+        {
+            "location": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "entry": "KVMS Pro Lite",
+            "command": "\"C:\\Program Files\\CP Plus\\KVMSProLite\\KVMS Pro Lite.exe\"",
+            "executable_path": "C:\\Program Files\\CP Plus\\KVMSProLite\\KVMS Pro Lite.exe",
+            "status": "REVIEW REQUIRED"
+        },
+        {
+            "location": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "entry": "CanvaAutoLaunchAvailabilityCheckAgent",
+            "command": "\"C:\\Users\\BALAJI\\AppData\\Local\\Programs\\Canva\\Canva.exe\" --start-availability-check-agent",
+            "executable_path": "C:\\Users\\BALAJI\\AppData\\Local\\Programs\\Canva\\Canva.exe",
+            "status": "APPROVED"
+        },
+        {
+            "location": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "entry": "MicrosoftEdgeAutoLaunch_D7C8C20D048BD70F4EF18DC61F3A3DFB",
+            "command": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --win-session-start",
+            "executable_path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+            "status": "APPROVED"
+        },
+        {
+            "location": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "entry": "Ditto",
+            "command": "C:\\Program Files\\Ditto\\Ditto.exe",
+            "executable_path": "C:\\Program Files\\Ditto\\Ditto.exe",
+            "status": "APPROVED"
+        },
+        {
+            "location": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "entry": "Opera Browser Assistant",
+            "command": "\"C:\\Users\\BALAJI\\AppData\\Local\\Programs\\Opera\\assistant\\browser_assistant.exe\" --autostart",
+            "executable_path": "C:\\Users\\BALAJI\\AppData\\Local\\Programs\\Opera\\assistant\\browser_assistant.exe",
+            "status": "APPROVED"
+        },
+        {
+            "location": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "entry": "SecurityHealth",
+            "command": "%windir%\\system32\\SecurityHealthSystray.exe",
+            "executable_path": "%windir%\\system32\\SecurityHealthSystray.exe",
+            "status": "APPROVED"
+        },
+        {
+            "location": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "entry": "RtkAudUService",
+            "command": "\"C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\realtekservice.inf_amd64_807802da47ae00a3\\RtkAudUService64.exe\" -background",
+            "executable_path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\realtekservice.inf_amd64_807802da47ae00a3\\RtkAudUService64.exe",
+            "status": "APPROVED"
+        },
+        {
+            "location": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "entry": "AvastUI.exe",
+            "command": "\"C:\\Program Files\\Avast Software\\Avast\\AvLaunch.exe\" /gui",
+            "executable_path": "C:\\Program Files\\Avast Software\\Avast\\AvLaunch.exe",
+            "status": "APPROVED"
+        }
+    ]
+}

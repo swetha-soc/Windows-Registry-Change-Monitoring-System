@@ -1,0 +1,7 @@
+{
+    "scan_time": "2026-12-18 12:42:22",
+    "total_checks": 8,
+    "total_alerts": 0,
+    "alerts": [],
+    "note": "Alerts indicate suspicious registry configurations and require manual investigation. They are not proof of malware."
+}
