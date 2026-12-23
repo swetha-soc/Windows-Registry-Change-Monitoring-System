@@ -1,143 +1,40 @@
-# Windows Registry Change Monitoring System
+# Screenshots
 
-**A Python-Based Cybersecurity Project**
+Windows Registry Change Monitoring System
 
-## Project Overview
+The files are unaltered copies of the original screenshots; only the filenames are new.
 
-The Windows Registry Change Monitoring System is a Python-based project developed to monitor selected Windows Registry locations and identify changes that may require security review.
+| File | Area | What it shows | Original filename |
+|---|---|---|---|
+| 01_Baseline_Creation.png | Baseline | Baseline script reading the keys and saving baseline.json. An earlier run; the demo key did not exist yet. | 22 Final Registry Baseline.png |
+| 02_Add_Test_Run.png | ADD test | add_test.py creates TestEntry. | Test 01 Add test.png |
+| 03_Add_Detected_Continuous.png | ADD test, continuous monitoring | Continuous monitor detects ADD of TestEntry. | Test 02 Add Detection.png |
+| 04_Modify_Test_Run.png | MODIFY test | modify_test.py changes TestEntry. | Test 03 Modify Test.png |
+| 05_Modify_Detected_Continuous.png | MODIFY test, continuous monitoring | Continuous monitor detects MODIFY. | Test 04 Modify Detection.png |
+| 06_Delete_Test_Run.png | DELETE test | delete_test.py removes TestEntry. | Test 05 Delete test.png |
+| 07_Delete_Detected_Continuous.png | DELETE test, continuous monitoring | Continuous monitor detects DELETE. | Test 06 Delete Detection.png |
+| 08_Continuous_Monitor_Event_Log.png | Continuous monitoring | The six events saved in continuous_monitor.jsonl. | 07 Continuous Monitor log.png |
+| 09_Change_Detector_Added.png | Change detection | Change detector reports ADDED for DemoEntry. | 09 Registry new entry detection.png |
+| 10_Change_Detector_Modified.png | Change detection | Change detector reports MODIFIED for DemoEntry. | 11 registry modified entry detection.png |
+| 11_Change_Detector_Deleted.png | Change detection | Change detector reports DELETED for DemoEntry. | 12 registry deleted entry detection.png |
+| 12_Integrity_Verified.png | SHA-256 integrity | Baseline matches its saved SHA-256 value. | 08 Integrity Verified.png |
+| 13_Integrity_Warning.png | SHA-256 integrity | Warning after the baseline file was modified for testing. | 09 Integrity Warning.png |
+| 14_Integrity_Restored.png | SHA-256 integrity | Verified again after restoration. | 10 Integrity Restored.png |
+| 15_Suspicious_Scan_HKCU.png | Supporting: suspicious registry scan | Selected security-related values under HKCU listed for review. | 11A_Suspicious_Scan_HKCU.png |
+| 16_Suspicious_Scan_HKLM.png | Supporting: suspicious registry scan | Part of the values under HKLM listed for review. | 11B_Suspicious_Scan_HKLM.png |
+| 17_Risk_Analysis.png | Risk analysis | No configured risk indicator detected. | 51 Risk Analyzer Verified.png |
+| 18_Alert_Generation.png | Alert generation | 8 checks performed, 0 alerts. | 53 Alert_Generator_Integration_Test.png |
+| 19_Security_Logger.png | Security logging | Security log updated. | 54  Security Logger Integration Test.png |
+| 20_Security_Log_Content.png | Security logging | Part of the security log. | 17B_Security_Log_Content part2.png |
+| 21_Consolidated_Report_Generation.png | Consolidated report | Report generated: 10 entries, 0 changes, 6 events, 0 alerts, 50 log entries. | 55 Final Security Report Integration Test.png |
+| 22_Consolidated_Report_Changes.png | Consolidated report | JSON section for changes and monitoring events. | 56 Consolidated_Security_Report_JSON part2.png |
+| 23_Consolidated_Report_Alerts_Log.png | Consolidated report | JSON section for alerts and security log. | 56 Consolidated_Security_Report_JSON part4.png |
+| 24_KVMS_Certificate_Warning.png | Supporting: review reason | Certificate validity warning for KVMS Pro Lite. Not proof of malware. | 46 KVMS Digital signature.png |
+| 25_Latest_Windows_Run_Part1.png | Registry monitoring, latest run | Run of 22 December 2026, 10:26:52, with entry statuses. | Registry Monitor Windows Verified.png |
+| 26_Latest_Windows_Run_Part2.png | Registry monitoring, latest run | 10 entries, 9 approved, 1 review, 0 changes; completed. | Registry Monitor Windows Verified2.png |
 
-The Windows Registry stores important system and application configuration settings. Unauthorized changes to registry entries may affect system behaviour and startup processes.
+## Missing evidence
 
-This project uses registry monitoring, baseline comparison, integrity checking, suspicious indicator analysis, and security logging to help identify and record registry changes.
-
-## Project Objectives
-
-- Monitor selected Windows autorun registry locations.
-- Detect registry entries that are added, modified, or deleted.
-- Create and compare registry baseline snapshots.
-- Verify baseline integrity using SHA-256 hashing.
-- Review selected suspicious registry indicators.
-- Generate monitoring reports and security logs.
-
-## Technologies Used
-
-- Python
-- Windows Registry
-- Python `winreg` module
-- `hashlib` and SHA-256
-- JSON
-- Windows Operating System
-
-## Main Features
-
-### 1. Registry Monitoring
-Monitors selected Run and RunOnce registry locations under HKCU and HKLM.
-
-### 2. Baseline Creation
-Creates registry snapshots that can be used for comparison.
-
-### 3. Change Detection
-Identifies ADD, MODIFY, and DELETE changes in monitored registry data.
-
-### 4. Integrity Checking
-Uses SHA-256 hashing to verify baseline integrity.
-
-### 5. Suspicious Indicator Analysis
-Checks selected registry locations related to security settings and system behaviour.
-
-### 6. Continuous Monitoring
-Supports periodic monitoring with a configured interval of 30 seconds.
-
-### 7. Alert Generation and Logging
-Records monitoring results and generates alerts when configured conditions are detected.
-
-### 8. Consolidated Security Report
-Collects monitoring results into a consolidated JSON report.
-
-## Project Modules
-
-| File Name | Purpose |
-|---|---|
-| `registry_monitor.py` | Main registry monitoring |
-| `registry_baseline.py` | Baseline creation |
-| `registry_change_detector.py` | Change detection |
-| `registry_integrity_checker.py` | Integrity verification |
-| `registry_suspicious_detector.py` | Suspicious indicator checking |
-| `registry_risk_analyzer.py` | Risk indicator analysis |
-| `registry_alert_generator.py` | Alert generation |
-| `registry_security_logger.py` | Security event logging |
-| `registry_continuous_monitor.py` | Periodic monitoring |
-| `final_security_report.py` | Consolidated report generation |
-
-Additional Python files support testing, cleanup, baseline approval, and hash checking.
-
-## Project Workflow
-
-1. Read selected Windows Registry locations.
-2. Create or load a baseline snapshot.
-3. Monitor registry data periodically.
-4. Compare current data with the baseline.
-5. Identify ADD, MODIFY, and DELETE changes.
-6. Review selected suspicious indicators.
-7. Generate logs and alerts when applicable.
-8. Save monitoring results and reports.
-
-## Latest Project Results
-
-The latest recorded consolidated report contains:
-
-- Total autorun entries: 10
-- Approved entries: 9
-- Review-required entries: 1
-- Latest detected changes: 0
-- Continuous monitoring events: 6
-- Security alerts: 0
-- Security log entries: 50
-- Monitoring interval: 30 seconds
-
-The review-required entry, KVMS Pro Lite, was flagged because of a certificate validity warning. This does not confirm that the entry is malware.
-
-## Project Limitations
-
-- The project monitors selected registry locations, not the entire Windows Registry.
-- Risk analysis is limited to configured indicators.
-- Zero alerts do not guarantee that a system is completely malware-free.
-- A positive test of an unsafe security-setting modification was not performed.
-
-## Requirements
-
-- Windows operating system
-- Python installed
-- Access permissions required to read the selected registry locations
-
-## How to Use
-
-1. Download or clone this repository.
-2. Open the project folder in Windows.
-3. Open the source code folder.
-4. Run the required Python monitoring scripts.
-5. Review the generated reports and log files.
-
-Use the test scripts only for their intended safe demonstration purposes. Do not modify important Windows Registry settings for testing.
-
-## Project Deliverables
-
-- Python source code
-- Registry monitoring toolkit
-- Project documentation
-- Monitoring screenshots
-- Baseline and integrity check evidence
-- Architecture and workflow diagrams
-- Final project presentation
-
-## Internship Details
-
-**Company:** Unified Mentor Pvt. Ltd.  
-**Domain:** Cybersecurity  
-**Project:** Windows Registry Change Monitoring System  
-**Internship Duration:** 05 December 2026 – 05 March 2027
-
-## Conclusion
-
-This project demonstrates a practical approach to monitoring selected Windows Registry locations, detecting changes, checking baseline integrity, and recording security-related information using Python.
-
+- A positive risk or alert test with an unsafe security setting was not performed, so both results shown are zero-detection results.
+- No screenshot here shows a Windows signature validity result for OneDrive, Microsoft Edge, SecurityHealth, the Realtek service or Avast.
+- No newer baseline creation screenshot is included; 01 is from an earlier run.
