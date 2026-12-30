@@ -1,0 +1,49 @@
+﻿Screenshot filename,Description,Report chapter,Figure number,Original filename,Edit
+01_Project_Setup/Fig01_First_Program_Output.png,Initial program output in Python IDLE,Chapter 3,1,03 firts program output.png,Unchanged
+01_Project_Setup/Fig03_Project_Folder_Structure.png,Project folder structure,Chapter 5,3,01 project folder structure.png,Cropped for privacy
+02_Baseline/Fig04_Baseline_Creation.png,Baseline creation output,Chapter 5,4,22 Final Registry Baseline.png,Unchanged
+02_Baseline/Fig05_Baseline_JSON.png,Structure of baseline.json,Chapter 5,5,07 Baseline_JSON file.png,Unchanged
+06_Security_Analysis/Fig06_Opera_Assistant_Location.png,Location of the Opera Browser Assistant executable,Chapter 5,6,47 Opera Browser Assistant File location.png,Cropped for privacy
+06_Security_Analysis/Fig07_Opera_Assistant_Signature.png,Opera Browser Assistant signature reported as valid,Chapter 5,7,48 Opera_Browser_Assistant_Digital_Signature.png,Unchanged
+06_Security_Analysis/Fig08_Opera_Signature.png,Opera signature reported as valid,Chapter 5,8,24 Opera Digital Signature.png,Unchanged
+06_Security_Analysis/Fig09_Canva_Signature.png,Canva signature reported as valid,Chapter 5,9,29_Canva_Digital_Signature_Verified.png,Unchanged
+06_Security_Analysis/Fig10_Ditto_Signature.png,Ditto signature reported as valid,Chapter 5,10,34 Ditto Digital Signature.png,Unchanged
+06_Security_Analysis/Fig11_Avast_Signature_Listed.png,Signature listed without a validity result,Chapter 5,11,43 Avast Digital Signature.png,Unchanged
+06_Security_Analysis/Fig12_KVMS_Certificate_Warning.png,Certificate warning for KVMS Pro Lite,Chapter 5,12,46 KVMS Digital signature.png,Unchanged
+04_Change_Detection/Fig14_Change_Detector_Added.png,Change detector reporting an added value,Chapter 7,14,09 Registry new entry detection.png,Unchanged
+04_Change_Detection/Fig15_Change_Detector_Modified.png,Change detector reporting a modified value,Chapter 7,15,11 registry modified entry detection.png,Unchanged
+04_Change_Detection/Fig16_Change_Detector_Deleted.png,Change detector reporting a deleted value,Chapter 7,16,12 registry deleted entry detection.png,Unchanged
+03_Registry_Monitoring/Fig17_Add_Test.png,Output of add_test.py,Chapter 7,17,Test 01 Add test.png,Unchanged
+03_Registry_Monitoring/Fig18_Monitor_Detects_ADD.png,Continuous monitor detecting ADD,Chapter 7,18,Test 02 Add Detection.png,Unchanged
+03_Registry_Monitoring/Fig19_Modify_Test.png,Output of modify_test.py,Chapter 7,19,Test 03 Modify Test.png,Unchanged
+03_Registry_Monitoring/Fig20_Monitor_Detects_MODIFY.png,Continuous monitor detecting MODIFY,Chapter 7,20,Test 04 Modify Detection.png,Unchanged
+03_Registry_Monitoring/Fig21_Delete_Test.png,Output of delete_test.py,Chapter 7,21,Test 05 Delete test.png,Unchanged
+03_Registry_Monitoring/Fig22_Monitor_Detects_DELETE.png,Continuous monitor detecting DELETE,Chapter 7,22,Test 06 Delete Detection.png,Unchanged
+03_Registry_Monitoring/Fig23_Continuous_Monitor_Log.png,Contents of continuous_monitor.jsonl,Chapter 7,23,07 Continuous Monitor log.png,Unchanged
+04_Change_Detection/Fig24_Test_Key_Cleanup.png,Cleanup of the demonstration key,Chapter 7,24,21 safe test key cleanup.png,Unchanged
+05_Integrity_Check/Fig25_Integrity_Verified.png,Baseline integrity verified,Chapter 7,25,08 Integrity Verified.png,Unchanged
+05_Integrity_Check/Fig26_Integrity_Warning.png,Integrity warning for a modified baseline,Chapter 7,26,09 Integrity Warning.png,Unchanged
+05_Integrity_Check/Fig27_Integrity_Restored.png,Verification after restoring the baseline,Chapter 7,27,10 Integrity Restored.png,Unchanged
+06_Security_Analysis/Fig28_Suspicious_Scan_HKCU.png,Suspicious registry scan of HKCU,Chapter 7,28,11A_Suspicious_Scan_HKCU.png,Unchanged
+06_Security_Analysis/Fig29_Suspicious_Scan_HKLM.png,Suspicious registry scan of HKLM,Chapter 7,29,11B_Suspicious_Scan_HKLM.png,Unchanged
+06_Security_Analysis/Fig30_Allowlist_Analysis.png,Final allowlist analysis (first part),Chapter 7,30,52 Registry Monitor Integration Test part1.png,Unchanged
+06_Security_Analysis/Fig31_Allowlist_Totals.png,Final allowlist analysis (totals),Chapter 7,31,52 Registry Monitor Integration Test part2.png,Unchanged
+06_Security_Analysis/Fig32a_Monitor_Windows_Run.png,Corrected monitor run (first part),Chapter 7,32a,Registry Monitor Windows Verified.png,Unchanged
+06_Security_Analysis/Fig32b_Monitor_Windows_Totals.png,Corrected monitor run (totals),Chapter 7,32b,Registry Monitor Windows Verified2.png,Unchanged
+06_Security_Analysis/Fig33_Risk_Analyzer.png,Risk analyzer output,Chapter 7,33,51 Risk Analyzer Verified.png,Unchanged
+06_Security_Analysis/Fig34_Alert_Generator.png,Alert generator output,Chapter 7,34,53 Alert_Generator_Integration_Test.png,Unchanged
+06_Security_Analysis/Fig35_Alert_Logic_Test.png,Simulated alert logic test (no registry change),Chapter 7,35,test_alert_logic.png,Unchanged
+07_Logs_and_Final_Report/Fig36_Security_Logger.png,Security logger output,Chapter 7,36,54  Security Logger Integration Test.png,Unchanged
+07_Logs_and_Final_Report/Fig37_Security_Log.png,Portion of the security log,Chapter 7,37,17B_Security_Log_Content part2.png,Unchanged
+07_Logs_and_Final_Report/Fig38_Final_Report_Generation.png,"Consolidated report generation (18 Dec, 50 log entries)",Chapter 7,38,55 Final Security Report Integration Test.png,Unchanged
+07_Logs_and_Final_Report/Fig39_JSON_Changes_Events.png,Consolidated JSON: changes and monitoring events,Chapter 8,39,56 Consolidated_Security_Report_JSON part2.png,Unchanged
+07_Logs_and_Final_Report/Fig40_JSON_Alerts_Log.png,Consolidated JSON: alerts and security log,Chapter 8,40,56 Consolidated_Security_Report_JSON part4.png,Unchanged
+02_Baseline/S01_Existing_Baseline_Protection.png,Existing baseline is not overwritten,Chapter 7,Supporting (T21),Existing Baseline Protection.png,Unchanged
+04_Change_Detection/S02_Log_Add_Modify_Delete_09Dec.png,"Security log with TestEntry ADD, MODIFY, DELETE on 9 Dec",Chapter 7,Supporting,10 Registry Add Modified Delete Test Evidence.png,Cropped for privacy
+06_Security_Analysis/S03_OneDrive_Signature_Listed.png,OneDrive signature listed (validity not shown),Chapter 5,Supporting,21 Onedrive Digital signature.png,Unchanged
+06_Security_Analysis/S04_Edge_Signature_Listed.png,Edge signature listed (validity not shown),Chapter 5,Supporting,31_Microsoft_Edge_Digital_Signature_Verified.png,Unchanged
+06_Security_Analysis/S05_SecurityHealth_Signature_Listed.png,SecurityHealth catalog signatures listed,Chapter 5,Supporting,37 SecurityHealth Digital Signature.png,Unchanged
+06_Security_Analysis/S06_Realtek_Signature_Listed.png,Realtek signatures listed,Chapter 5,Supporting,40_Realtek_Digital_Signature.png,Unchanged
+06_Security_Analysis/S07_Suspicious_Scan_Total.png,Total of 59 values listed for review,Chapter 7,Supporting (T11),11C_Suspicious_Scan_Summary.png,Cropped for privacy
+06_Security_Analysis/S08_Allowlist_Start_0_Approved.png,Starting state: 0 of 10 approved,Chapter 7,Supporting,18 Autorun Allowlist Review part2.png,Unchanged
+07_Logs_and_Final_Report/S09_Final_Report_28Dec.png,"Latest report run: 10 entries, 0 changes, 6 events, 0 alerts, 60 log lines",Chapter 8,Supporting,final security consolidated report.png,Unchanged
